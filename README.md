@@ -28,6 +28,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1707-maximum-xor-with-an-element-from-array](https://github.com/Krrish-Raj-16/DSA/tree/main/1707-maximum-xor-with-an-element-from-array/) | Hard |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/Krrish-Raj-16/DSA/tree/main/2035-partition-array-into-two-arrays-to-minimize-sum-difference/) | Hard |
 | [2040-kth-smallest-product-of-two-sorted-arrays](https://github.com/Krrish-Raj-16/DSA/tree/main/2040-kth-smallest-product-of-two-sorted-arrays/) | Hard |
+| [2251-number-of-flowers-in-full-bloom](https://github.com/Krrish-Raj-16/DSA/tree/main/2251-number-of-flowers-in-full-bloom/) | Hard |
 | [2935-maximum-strong-pair-xor-ii](https://github.com/Krrish-Raj-16/DSA/tree/main/2935-maximum-strong-pair-xor-ii/) | Hard |
 | [3689-maximum-total-subarray-value-i](https://github.com/Krrish-Raj-16/DSA/tree/main/3689-maximum-total-subarray-value-i/) | Medium |
 ## Divide and Conquer
@@ -45,6 +46,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0912-sort-an-array](https://github.com/Krrish-Raj-16/DSA/tree/main/0912-sort-an-array/) | Medium |
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/Krrish-Raj-16/DSA/tree/main/1353-maximum-number-of-events-that-can-be-attended/) | Medium |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/Krrish-Raj-16/DSA/tree/main/2035-partition-array-into-two-arrays-to-minimize-sum-difference/) | Hard |
+| [2251-number-of-flowers-in-full-bloom](https://github.com/Krrish-Raj-16/DSA/tree/main/2251-number-of-flowers-in-full-bloom/) | Hard |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -82,6 +84,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0127-word-ladder](https://github.com/Krrish-Raj-16/DSA/tree/main/0127-word-ladder/) | Hard |
 | [0208-implement-trie-prefix-tree](https://github.com/Krrish-Raj-16/DSA/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0621-task-scheduler](https://github.com/Krrish-Raj-16/DSA/tree/main/0621-task-scheduler/) | Medium |
+| [2251-number-of-flowers-in-full-bloom](https://github.com/Krrish-Raj-16/DSA/tree/main/2251-number-of-flowers-in-full-bloom/) | Hard |
 | [2935-maximum-strong-pair-xor-ii](https://github.com/Krrish-Raj-16/DSA/tree/main/2935-maximum-strong-pair-xor-ii/) | Hard |
 ## String
 | Problem Name | Difficulty |
@@ -155,10 +158,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0300-longest-increasing-subsequence](https://github.com/Krrish-Raj-16/DSA/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/Krrish-Raj-16/DSA/tree/main/2035-partition-array-into-two-arrays-to-minimize-sum-difference/) | Hard |
 | [2040-kth-smallest-product-of-two-sorted-arrays](https://github.com/Krrish-Raj-16/DSA/tree/main/2040-kth-smallest-product-of-two-sorted-arrays/) | Hard |
+| [2251-number-of-flowers-in-full-bloom](https://github.com/Krrish-Raj-16/DSA/tree/main/2251-number-of-flowers-in-full-bloom/) | Hard |
 ## Ordered Set
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/Krrish-Raj-16/DSA/tree/main/2035-partition-array-into-two-arrays-to-minimize-sum-difference/) | Hard |
+| [2251-number-of-flowers-in-full-bloom](https://github.com/Krrish-Raj-16/DSA/tree/main/2251-number-of-flowers-in-full-bloom/) | Hard |
 ## Bitmask
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -230,4 +235,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/Krrish-Raj-16/DSA/tree/main/3751-total-waviness-of-numbers-in-range-i/) | Medium |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2251-number-of-flowers-in-full-bloom](https://github.com/Krrish-Raj-16/DSA/tree/main/2251-number-of-flowers-in-full-bloom/) | Hard |
 <!---LeetCode Topics End-->
