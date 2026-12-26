@@ -230,6 +230,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0780-reaching-points](https://github.com/Krrish-Raj-16/DSA/tree/main/0780-reaching-points/) | Hard |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/Krrish-Raj-16/DSA/tree/main/3751-total-waviness-of-numbers-in-range-i/) | Medium |
 ## Enumeration
 | Problem Name | Difficulty |
@@ -239,4 +240,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/Krrish-Raj-16/DSA/tree/main/2251-number-of-flowers-in-full-bloom/) | Hard |
+## Euclidean Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0780-reaching-points](https://github.com/Krrish-Raj-16/DSA/tree/main/0780-reaching-points/) | Hard |
+## Greatest Common Divisor
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0780-reaching-points](https://github.com/Krrish-Raj-16/DSA/tree/main/0780-reaching-points/) | Hard |
 <!---LeetCode Topics End-->
